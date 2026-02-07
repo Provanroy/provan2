@@ -1,0 +1,84 @@
+body{
+    margin:0;
+    font-family: "Roboto", sans-serif;
+}
+
+
+.hafe-div{
+    width: 40%;
+    float: left;
+    padding:2%;
+    margin-left: 5%;
+}
+.image{
+    width: 70%;
+}
+.button{
+    text-decoration: none;
+    background-color:palevioletred;
+    color: white;
+    border-radius: 5px;
+    padding: 2px;
+}
+.top-banner{
+background-image: url(image/header-bg.png);
+background-repeat: no-repeat;
+background-size: cover;
+overflow: hidden;
+padding: 50px 0;
+}
+.orang-color{
+    color: orange;
+    font-weight: 700;
+}
+P{
+    color: gray;
+}
+.mide-banner{
+    background-image: url(image/biography-bg.png);
+    background-repeat: no-repeat;
+background-size:cover;
+overflow: hidden;
+padding:50px 0;
+}
+.project-image{
+    width: 30%;
+    float:left;
+    padding:5px;
+    margin-left: 5px;
+}
+.picture{
+    width: 100%;
+    margin: 50px;
+}
+.image-tag{
+    text-align:center;
+    font-size:30px;
+}
+.fotter-div{
+    background-color:pink;
+width:300px;
+    margin:50px auto;
+    text-align:center;  
+    padding:20px;
+    border-radius:10px;
+
+}
+.footer-p{
+    text-align:center;
+    color: gray;
+}
+.div-box{
+    width: 300px;
+    margin: 50px auto;
+    text-align: center;
+    padding:20px ;
+} 
+.last{
+    background-image: url(image/footer-bg.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding: 80px 0;
+    text-align: center;
+}
